@@ -55,6 +55,6 @@ Não há conjunto de ícones próprio. Prefira palavra a ícone; se precisar, us
 
 ## O que ainda falta confirmar
 
-- Autoria da arte do boi, para creditar. A arte foi vetorizada de um PNG de 750 px; com o original em alta, vale refazer.
+- A arte do boi é de Audifax Rios; credite sempre. Ela foi vetorizada de um PNG de 750 px; com o original em alta, vale refazer.
 - `noite-funda`, `link` e os cinzas de texto são cores derivadas, não estão na arte.
 - Datas, lugares e frases nas prévias são exemplos.
