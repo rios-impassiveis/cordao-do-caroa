@@ -1,5 +1,6 @@
 ---
 titulo: Dia de Reis
+tipo: Apresentação
 data: 2027-01-06
 hora: ""
 local: Horário e local a confirmar

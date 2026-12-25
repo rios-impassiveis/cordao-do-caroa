@@ -1,9 +1,11 @@
+{% set cores = { "Apresentação": "verde-chifre", "Ensaio": "amarelo-sol", "Oficina": "laranja-couro", "Pesquisa": "lilas-orelha", "Festa": "rosa-fruta" } %}
 {% macro item(e) %}
-<li data-dia="{{ e.data.data | iso }}">
-<div class="quando"><b>{{ e.data.data | dia }}</b>{{ e.data.data | mesAno }}</div>
-<div><h3>{{ e.data.titulo }}</h3>
-<p>{{ e.data.data | semana | capitalize }}{% if e.data.hora %}, {{ e.data.hora }}{% endif %}. {{ e.data.local }}</p>
+<li class="cc-cartao" data-dia="{{ e.data.data | iso }}">
+<div class="cc-data">{{ e.data.data | dia }} <small>{{ e.data.data | mesAno }}</small></div>
+<h3>{{ e.data.titulo }}</h3>
+<p>{{ e.data.data | semana | capitalize }}{% if e.data.hora %}, {{ e.data.hora }}{% endif %}<br>{{ e.data.local }}</p>
 {{ e.content | safe }}
-{% if e.data.link %}<p><a href="{{ e.data.link }}">Mais informações<span class="pular"> sobre {{ e.data.titulo }}</span></a></p>{% endif %}
-</div></li>
+{% if e.data.link %}<p><a href="{{ e.data.link }}">Saber mais<span class="pular"> sobre {{ e.data.titulo }}</span></a></p>{% endif %}
+{% if e.data.tipo %}<span class="cc-etiqueta" style="--cor:var(--{{ cores[e.data.tipo] or "verde-chifre" }})">{{ e.data.tipo }}</span>{% endif %}
+</li>
 {% endmacro %}

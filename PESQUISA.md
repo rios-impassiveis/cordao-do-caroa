@@ -34,6 +34,7 @@ Levantamento de 25/12/2026. Fontes marcadas com (i) foram consultadas só por tr
 4. Local e horário do Dia de Reis de 2027.
 5. Fotos com autorização de uso e crédito.
 6. Os integrantes citados aprovam seus nomes no site?
+7. Quem fez a arte do boi, para dar o crédito?
 
 ## Trabalhos acadêmicos
 

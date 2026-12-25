@@ -1,10 +1,11 @@
 ---
 layout: base.njk
 title: Pesquisas
+elemento: estrela-prata
 permalink: /pesquisas/
 resumo: Teses e dissertações sobre o Cordão do Caroá e a tradição em que ele se formou.
 ---
 {% macro obra(p) %}<li><h3><a href="{{ p.link }}">{{ p.titulo }}</a></h3><p><strong>{{ p.autor }}, {{ p.ano }}.</strong> {{ p.tipo }}.</p><p>{{ p.resumo }}</p></li>{% endmacro %}
 <section class="faixa"><div class="miolo"><h2>Sobre o grupo</h2><ul class="lista">{% for p in pesquisas.itens %}{% if p.sobre_o_grupo %}{{ obra(p) }}{% endif %}{% endfor %}</ul></div></section>
-<section class="faixa" style="padding-top:0"><div class="miolo"><h2>Sobre a tradição</h2><ul class="lista">{% for p in pesquisas.itens %}{% if not p.sobre_o_grupo %}{{ obra(p) }}{% endif %}{% endfor %}</ul>
+<section class="faixa"><div class="miolo"><h2>Sobre a tradição</h2><ul class="lista">{% for p in pesquisas.itens %}{% if not p.sobre_o_grupo %}{{ obra(p) }}{% endif %}{% endfor %}</ul>
 <p>Conhece outro trabalho? <a href="mailto:{{ site.email }}">Escreva para o grupo</a>.</p></div></section>

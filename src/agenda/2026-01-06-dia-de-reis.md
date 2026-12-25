@@ -1,5 +1,6 @@
 ---
 titulo: Dia de Reis nos jardins da Reitoria
+tipo: Apresentação
 data: 2026-01-06
 hora: 19h
 local: Jardins da Reitoria da UFC, Benfica

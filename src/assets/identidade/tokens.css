@@ -1,0 +1,152 @@
+/* Cordão do Caroá — identidade visual — generated from tokens.json */
+:root, [data-theme="dia"] {
+  --tinta: #0a0a0a; /* Preto do traço. Contorno de tudo e texto sobre qualquer pigmento. */
+  --azul-ceu: #3b7fc6; /* Cor principal: o fundo original da arte. Capas, cartazes, redes. Texto por cima sempre em tinta. */
+  --amarelo-sol: #ebcb52; /* Sol e letras. Ação principal (botões) e destaques. */
+  --verde-chifre: #43ae4e; /* Chifres. Segundo pigmento de área; etiquetas. */
+  --laranja-couro: #f2b063; /* Rosto do boi. Etiquetas, blocos de apoio. */
+  --rosa-fruta: #eb6390; /* Letra O de Caroá. Acento festivo, em área pequena. */
+  --vermelho-estrela: #ee5c7b; /* Estrela entre os chifres. Acento pontual. */
+  --lilas-orelha: #8b8bc0; /* Orelhas e hachuras do corpo. Apoio frio. */
+  --manto: #f5f8f9; /* Branco do corpo do boi. Fundo de leitura no tema dia. */
+  --noite-funda: #1b1c3b; /* Lilás da orelha escurecido (cor derivada, não está na arte). Fundo do tema noite. */
+  --fundo: var(--manto); /* Fundo de página. */
+  --superficie: #ffffff; /* Cartões e caixas sobre o fundo. */
+  --texto: var(--tinta); /* Texto principal sobre fundo e superficie. */
+  --texto-suave: #4a4a55; /* Legendas e texto secundário sobre fundo e superficie. */
+  --contorno: var(--tinta); /* Bordas grossas e hachuras dos componentes. */
+  --link: #1f5c9e; /* Links em texto corrido, sempre sublinhados. */
+  --foco: #1f5c9e; /* Anel de foco do teclado. */
+}
+[data-theme="noite"] {
+  --fundo: var(--noite-funda);
+  --superficie: #27294f;
+  --texto: var(--manto);
+  --texto-suave: #c3c5dd;
+  --contorno: var(--manto);
+  --link: #8fc1f2;
+  --foco: var(--amarelo-sol);
+}
+:root {
+  --esp-1: 4px; /* Ajuste fino. */
+  --esp-2: 8px; /* Entre ícone e texto. */
+  --esp-3: 16px; /* Respiro interno. */
+  --esp-4: 24px; /* Miolo de cartão. */
+  --esp-5: 40px; /* Entre blocos; altura do barrado em celular. */
+  --esp-6: 64px; /* Entre seções. */
+  --esp-7: 96px; /* Margem de capa. */
+  --canto-entalhe: 6px; /* Etiquetas e botões: quase reto, como corte de goiva. */
+  --canto-manto: 20px; /* Cartões: o canto do corpo do boi. */
+  --canto-roda: 999px; /* Sol, lua, estrelas e avatar. */
+  --traco-fino: 2px; /* Divisórias. */
+  --traco: 4px; /* Contorno padrão. */
+  --traco-grosso: 7px; /* Contorno de cartaz. */
+  --font-titulo: "Londrina Solid", Impact, sans-serif;
+  --font-texto: "Alegreya Sans", "Trebuchet MS", sans-serif;
+  --text-grito: 900 88px/0.95 var(--font-titulo); /* Cartaz e capa. Até quatro palavras. */
+  --text-titulo-1: 900 56px/1 var(--font-titulo); /* Título de página. */
+  --text-titulo-2: 900 36px/1.1 var(--font-titulo); /* Seção. */
+  --text-titulo-3: 400 24px/1.2 var(--font-titulo); /* Título de cartão. */
+  --text-abertura: 400 22px/1.45 var(--font-texto); /* Primeiro parágrafo. */
+  --text-corpo: 400 18px/1.55 var(--font-texto); /* Texto corrido. */
+  --text-rotulo: 800 17px/1.2 var(--font-texto); /* Botões e etiquetas. */
+  --text-legenda: 400 15px/1.4 var(--font-texto); /* Créditos e legendas. */
+}
+.grito {
+  font-family: var(--font-titulo);
+  font-size: 88px;
+  line-height: 0.95;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.titulo-1 {
+  font-family: var(--font-titulo);
+  font-size: 56px;
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.titulo-2 {
+  font-family: var(--font-titulo);
+  font-size: 36px;
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: 0;
+}
+.titulo-3 {
+  font-family: var(--font-titulo);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.abertura {
+  font-family: var(--font-texto);
+  font-size: 22px;
+  line-height: 1.45;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.corpo {
+  font-family: var(--font-texto);
+  font-size: 18px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.rotulo {
+  font-family: var(--font-texto);
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.legenda {
+  font-family: var(--font-texto);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Londrina Solid";
+  src: url("fonts/LondrinaSolid-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Londrina Solid";
+  src: url("fonts/LondrinaSolid-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-800.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("fonts/AlegreyaSans-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

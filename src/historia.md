@@ -1,6 +1,7 @@
 ---
 layout: historia.njk
 title: História
+elemento: lua
 permalink: /historia/
 resumo: Da Faculdade de Educação da UFC às ruas do Benfica, com os mestres de Juazeiro do Norte.
 ---

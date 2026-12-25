@@ -39,7 +39,8 @@ Entre em `/admin/`.
 - `src/agenda/`: um arquivo por evento. O que já passou vai sozinho para "Já aconteceu".
 - `src/blog/`: um arquivo por texto.
 - `src/historia.md` e `src/_data/`: história, linha do tempo, pesquisas, acervo e contatos.
-- `src/_includes/capacete.svg`: ilustração da capa. Pode ser trocada por uma foto do grupo.
+- `identidade/`: guia da identidade visual e desenhos originais em SVG. Leia antes de mexer no visual.
+- `src/assets/identidade/`: cores, fontes, componentes e imagens que o site usa.
 
 ## Rodar no computador
 

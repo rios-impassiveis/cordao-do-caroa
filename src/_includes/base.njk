@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dia">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,25 +9,32 @@
 <meta property="og:title" content="{{ t }}">
 <meta property="og:description" content="{{ resumo or site.descricao }}">
 <meta property="og:locale" content="pt_BR">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="{{ build.url }}/assets/identidade/compartilhar.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/identidade/avatar.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/identidade/avatar.png">
+<script>if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.theme="noite"</script>
+<link rel="stylesheet" href="/assets/identidade/tokens.css">
+<link rel="stylesheet" href="/assets/identidade/bundle.css">
 <link rel="stylesheet" href="/assets/estilo.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
-<header class="topo"><div class="miolo">
-<a class="marca" href="/">Cordão do Caroá</a>
+<header class="topo azul"><div class="miolo">
+<a href="/"><img src="/assets/identidade/letreiro.svg" width="126" height="72" alt="Cordão do Caroá, página inicial"></a>
 <nav aria-label="Principal">
 {%- for i in [["/historia/","História"],["/agenda/","Agenda"],["/blog/","Blog"],["/acervo/","Acervo"],["/pesquisas/","Pesquisas"],["/contato/","Contato"]] %}
 <a href="{{ i[0] }}"{% if page.url and page.url.startsWith(i[0]) %} aria-current="page"{% endif %}>{{ i[1] }}</a>
 {%- endfor %}
 </nav></div></header>
 <main id="conteudo">
-{% if title and not semCabecalho %}<header class="faixa cab"><div class="miolo"><h1>{{ title }}</h1>{% if resumo %}<p>{{ resumo }}</p>{% endif %}</div></header>{% endif %}
+{% if title %}<header class="cab azul"><div class="miolo"><div><h1>{{ title }}</h1>{% if resumo %}<p>{{ resumo }}</p>{% endif %}</div><img src="/assets/identidade/{{ elemento or "sol" }}.webp" width="140" height="140" alt=""></div></header>{% endif %}
 {{ content | safe }}
 </main>
 <footer class="faixa pe"><div class="miolo">
-<p>{{ site.nome }}<br>Benfica, Fortaleza, Ceará</p>
+<div><img class="so-dia" src="/assets/identidade/assinatura.webp" width="800" height="500" loading="lazy" alt="{{ site.nome }}"><img class="so-noite" src="/assets/identidade/assinatura-escuro.webp" width="800" height="500" loading="lazy" alt="{{ site.nome }}"></div>
 <nav aria-label="Redes e contato"><a href="mailto:{{ site.email }}">E-mail</a><a href="{{ site.instagram }}">Instagram</a><a href="{{ site.facebook }}">Facebook</a><a href="{{ site.mapa_cultural }}">Mapa Cultural do Ceará</a></nav>
 </div></footer>
+{% if title %}<div class="cc-barrado"></div>{% endif %}
 </body>
 </html>

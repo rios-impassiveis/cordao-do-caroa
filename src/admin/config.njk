@@ -23,6 +23,7 @@ collections:
     sortable_fields: { fields: [data, titulo], default: { field: data, direction: descending } }
     fields:
       - { name: titulo, label: Título, widget: string }
+      - { name: tipo, label: Tipo, widget: select, options: [Apresentação, Ensaio, Oficina, Pesquisa, Festa], default: Apresentação }
       - { name: data, label: Data, widget: datetime, type: date, format: YYYY-MM-DD }
       - { name: hora, label: Horário, widget: string, required: false, hint: "Ex.: 19h. Deixe vazio se ainda não souber." }
       - { name: local, label: Local, widget: string }
@@ -50,6 +51,7 @@ collections:
         file: src/historia.md
         fields:
           - { name: layout, widget: hidden, default: historia.njk }
+          - { name: elemento, widget: hidden, default: lua }
           - { name: permalink, widget: hidden, default: /historia/ }
           - { name: title, label: Título, widget: string }
           - { name: resumo, label: Resumo, widget: text }
