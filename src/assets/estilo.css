@@ -46,6 +46,8 @@ p{margin:0 0 1em}a{color:var(--link);text-underline-offset:3px}
 .faixas{columns:2;column-gap:48px;padding-left:1.8em;margin:24px 0}.faixas li{padding:5px 0;break-inside:avoid}
 .prosa>*{max-width:42rem}.prosa h2{margin:1.4em 0 .4em}.prosa>:first-child{margin-top:0}
 .prosa img{border:var(--traco) solid var(--contorno);margin-block:1.5em}
+p.autoria{font:var(--text-rotulo);margin:0 0 6px}
+.sobre{margin:var(--esp-5) 0;padding-top:var(--esp-4);border-top:var(--traco) solid var(--contorno)}.prosa .sobre h2{font:var(--text-titulo-3);margin:0 0 8px}
 .prosa blockquote{margin:1.6em 0;padding-left:var(--esp-4);border-left:var(--traco-grosso) solid var(--contorno);font:var(--text-abertura)}
 .prosa blockquote p:last-child{font:var(--text-legenda);margin:0}
 .pe{border-top:var(--traco) solid var(--contorno);padding-block:var(--esp-5)}

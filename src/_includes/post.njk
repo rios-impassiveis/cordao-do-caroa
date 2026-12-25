@@ -2,7 +2,9 @@
 layout: base.njk
 ---
 <article class="faixa"><div class="miolo prosa">
+{% set quem = autoria | nomes %}{% if quem %}<p class="autoria">Por {{ quem }}</p>{% endif %}
 <p class="fonte"><time datetime="{{ page.date | iso }}">{{ page.date | dataLonga }}</time></p>
 {{ content | safe }}
+{% if quem and sobre_autoria %}<aside class="sobre"><h2>Quem escreveu</h2><p>{{ sobre_autoria }}</p></aside>{% endif %}
 <p><a href="/blog/">Todos os textos</a></p>
 </div></article>

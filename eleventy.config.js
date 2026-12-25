@@ -10,6 +10,8 @@ module.exports = function (cfg) {
   cfg.addPassthroughCopy("src/assets");
 
   cfg.addFilter("iso", iso);
+  // ["Ana", "Bia", "Caio"] vira "Ana, Bia e Caio".
+  cfg.addFilter("nomes", (n) => new Intl.ListFormat("pt-BR").format([].concat(n || []).filter(Boolean)));
   cfg.addFilter("dataLonga", fmt({ day: "numeric", month: "long", year: "numeric" }));
   cfg.addFilter("dia", fmt({ day: "numeric" }));
   cfg.addFilter("mesAno", fmt({ month: "short", year: "numeric" }));

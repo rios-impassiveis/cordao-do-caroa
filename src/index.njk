@@ -19,7 +19,7 @@ layout: base.njk
 <p>No ciclo natalino, o Cordão sai em cortejo pelas ruas do Benfica e celebra o Dia de Reis nos jardins da Reitoria.</p><p><a href="/historia/">Ler a história do grupo</a></p></div>
 </div></section>
 <section class="faixa"><div class="miolo"><h2>Leia e ouça</h2><div class="cc-cartoes">
-{% for p in collections.posts %}{% if loop.index <= 2 %}<article class="cc-cartao"><h3><a href="{{ p.url }}">{{ p.data.title }}</a></h3><p>{{ p.data.resumo }}</p></article>{% endif %}{% endfor %}
+{% for p in collections.posts %}{% if loop.index <= 2 %}<article class="cc-cartao"><h3><a href="{{ p.url }}">{{ p.data.title }}</a></h3>{% set quem = p.data.autoria | nomes %}{% if quem %}<p class="autoria">Por {{ quem }}</p>{% endif %}<p>{{ p.data.resumo }}</p></article>{% endif %}{% endfor %}
 <article class="cc-cartao"><h3><a href="{{ acervo.disco.link }}">Ouça o disco do Cordão</a></h3><p>Lançado em {{ acervo.disco.ano }}, reúne {{ acervo.disco.faixas | length }} faixas entre peças do grupo, peças pesquisadas no Cariri e canções de outros autores.</p></article>
 </div></div></section>
 <script src="/assets/agenda.js"></script>

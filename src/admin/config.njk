@@ -40,6 +40,8 @@ collections:
     fields:
       - { name: title, label: Título, widget: string }
       - { name: date, label: Data, widget: datetime, type: date, format: YYYY-MM-DD }
+      - { name: autoria, label: Autoria, widget: list, field: { name: nome, label: Nome, widget: string }, required: false, hint: "Quem escreveu. Pode ter mais de uma pessoa." }
+      - { name: sobre_autoria, label: Sobre quem escreveu, widget: text, required: false, hint: "Uma ou duas frases. Aparece no fim do texto." }
       - { name: resumo, label: Resumo, widget: text, hint: "Uma ou duas frases. Aparece na lista do blog." }
       - { name: rascunho, label: Rascunho, widget: boolean, default: false, required: false, hint: "Ligado: o texto fica fora do site." }
       - { name: body, label: Texto, widget: markdown }
