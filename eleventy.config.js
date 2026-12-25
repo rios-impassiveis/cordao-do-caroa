@@ -1,0 +1,30 @@
+const { HtmlBasePlugin } = require("@11ty/eleventy");
+
+// Datas são sempre tratadas como "dia do calendário", sem fuso.
+const iso = (d) => (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10);
+const fmt = (opts) => (d) =>
+  new Intl.DateTimeFormat("pt-BR", { timeZone: "UTC", ...opts }).format(new Date(iso(d) + "T00:00:00Z"));
+
+module.exports = function (cfg) {
+  cfg.addPlugin(HtmlBasePlugin);
+  cfg.addPassthroughCopy("src/assets");
+
+  cfg.addFilter("iso", iso);
+  cfg.addFilter("dataLonga", fmt({ day: "numeric", month: "long", year: "numeric" }));
+  cfg.addFilter("dia", fmt({ day: "numeric" }));
+  cfg.addFilter("mesAno", fmt({ month: "short", year: "numeric" }));
+  cfg.addFilter("semana", fmt({ weekday: "long" }));
+
+  cfg.addCollection("posts", (api) =>
+    api.getFilteredByGlob("src/blog/*.md").filter((p) => !p.data.rascunho).sort((a, b) => b.date - a.date));
+  cfg.addCollection("eventos", (api) =>
+    api.getFilteredByGlob("src/agenda/*.md").sort((a, b) => iso(a.data.data).localeCompare(iso(b.data.data))));
+
+  return {
+    dir: { input: "src", output: "_site" },
+    markdownTemplateEngine: false,
+    htmlTemplateEngine: "njk",
+    // O GitHub Actions informa "/nome-do-repo/" antes do domínio próprio e "/" depois.
+    pathPrefix: process.env.BASE_PATH || "/",
+  };
+};

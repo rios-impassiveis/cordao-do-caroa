@@ -1,0 +1,115 @@
+---
+permalink: /admin/config.yml
+---
+# O nome do repositório é preenchido sozinho na publicação.
+backend:
+  name: github
+  repo: {{ build.repo }}
+  branch: main
+  # Depois de instalar o login para a equipe (veja o README), descomente:
+  # base_url: https://ENDERECO-DO-SEU-WORKER.workers.dev
+site_url: {{ build.url }}
+media_folder: src/assets/uploads
+public_folder: /assets/uploads
+{% raw %}
+collections:
+  - name: agenda
+    label: Agenda
+    label_singular: evento
+    folder: src/agenda
+    create: true
+    slug: "{{data}}-{{titulo}}"
+    summary: "{{data}} · {{titulo}}"
+    sortable_fields: { fields: [data, titulo], default: { field: data, direction: descending } }
+    fields:
+      - { name: titulo, label: Título, widget: string }
+      - { name: data, label: Data, widget: datetime, type: date, format: YYYY-MM-DD }
+      - { name: hora, label: Horário, widget: string, required: false, hint: "Ex.: 19h. Deixe vazio se ainda não souber." }
+      - { name: local, label: Local, widget: string }
+      - { name: link, label: Link para mais informações, widget: string, required: false }
+      - { name: body, label: Descrição, widget: markdown, required: false }
+  - name: blog
+    label: Blog
+    label_singular: texto
+    folder: src/blog
+    extension: md
+    format: frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: Título, widget: string }
+      - { name: date, label: Data, widget: datetime, type: date, format: YYYY-MM-DD }
+      - { name: resumo, label: Resumo, widget: text, hint: "Uma ou duas frases. Aparece na lista do blog." }
+      - { name: rascunho, label: Rascunho, widget: boolean, default: false, required: false, hint: "Ligado: o texto fica fora do site." }
+      - { name: body, label: Texto, widget: markdown }
+  - name: paginas
+    label: Páginas e dados
+    files:
+      - name: historia
+        label: História (texto)
+        file: src/historia.md
+        fields:
+          - { name: layout, widget: hidden, default: historia.njk }
+          - { name: permalink, widget: hidden, default: /historia/ }
+          - { name: title, label: Título, widget: string }
+          - { name: resumo, label: Resumo, widget: text }
+          - { name: body, label: Texto, widget: markdown }
+      - name: linha
+        label: Linha do tempo
+        file: src/_data/linha.json
+        fields:
+          - name: itens
+            label: Marcos
+            widget: list
+            summary: "{{fields.ano}}"
+            fields:
+              - { name: ano, label: Ano, widget: string }
+              - { name: texto, label: Texto, widget: text }
+              - { name: fonte, label: Fonte, widget: string }
+              - { name: link, label: Link da fonte, widget: string, required: false }
+      - name: pesquisas
+        label: Pesquisas
+        file: src/_data/pesquisas.json
+        fields:
+          - name: itens
+            label: Trabalhos
+            widget: list
+            summary: "{{fields.autor}}, {{fields.ano}}"
+            fields:
+              - { name: autor, label: Autoria, widget: string }
+              - { name: ano, label: Ano, widget: string }
+              - { name: titulo, label: Título, widget: string }
+              - { name: tipo, label: Tipo e instituição, widget: string }
+              - { name: resumo, label: Resumo, widget: text }
+              - { name: link, label: Link, widget: string }
+              - { name: sobre_o_grupo, label: É sobre o Cordão do Caroá, widget: boolean, default: true, required: false }
+      - name: acervo
+        label: Acervo
+        file: src/_data/acervo.json
+        fields:
+          - name: disco
+            label: Disco
+            widget: object
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: ano, label: Ano, widget: string }
+              - { name: link, label: Link para ouvir, widget: string }
+              - { name: faixas, label: Faixas, widget: list, field: { name: faixa, label: Faixa, widget: string } }
+          - name: videos
+            label: Vídeos
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: Título, widget: string }
+              - { name: link, label: Link, widget: string }
+      - name: site
+        label: Contatos e redes
+        file: src/_data/site.json
+        fields:
+          - { name: nome, label: Nome do grupo, widget: string }
+          - { name: descricao, label: Descrição para buscadores, widget: text }
+          - { name: email, label: E-mail, widget: string }
+          - { name: instagram, label: Instagram, widget: string }
+          - { name: facebook, label: Facebook, widget: string }
+          - { name: mapa_cultural, label: Mapa Cultural, widget: string }
+{% endraw %}

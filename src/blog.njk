@@ -1,0 +1,9 @@
+---
+layout: base.njk
+title: Blog
+permalink: /blog/
+resumo: Notícias, memórias e textos sobre o reisado.
+---
+<section class="faixa"><div class="miolo"><ul class="lista">
+{% for p in collections.posts %}<li><small>{{ p.date | dataLonga }}</small><h3><a href="{{ p.url }}">{{ p.data.title }}</a></h3><p>{{ p.data.resumo }}</p></li>{% endfor %}
+</ul></div></section>

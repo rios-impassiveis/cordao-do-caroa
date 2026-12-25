@@ -1,0 +1,24 @@
+---
+layout: base.njk
+---
+{% from "evento.njk" import item %}
+<section class="abre"><div class="miolo">
+<div class="diz"><h1>Reisado Brincantes Cordão do Caroá</h1>
+<p>Reisado de Congo do Benfica, em Fortaleza. Desde os anos 2000, estudantes, artistas e moradores do bairro brincam, pesquisam e ensinam o que aprenderam com mestres de Juazeiro do Norte.</p>
+<div class="botoes"><a class="botao" href="/agenda/">Ver a agenda</a><a class="botao vazado" href="/historia/">Conhecer a história</a></div></div>
+{% include "capacete.svg" %}
+</div></section>
+<section class="faixa sol"><div class="miolo"><h2>Próximas apresentações</h2>
+<ul class="eventos" id="futuros" data-max="3">{% for e in collections.eventos %}{{ item(e) }}{% endfor %}</ul>
+<p id="sem-eventos" hidden>Nenhuma data marcada agora. Acompanhe o grupo no <a href="{{ site.instagram }}">Instagram</a>.</p>
+</div></section>
+<section class="faixa"><div class="miolo dupla">
+<div><h2>Aprendido em Juazeiro, brincado no Benfica</h2></div>
+<div><p>O grupo nasceu na Faculdade de Educação da UFC e se tornou Programa de Extensão em 2003. Quem abriu a porta da tradição foi o Reisado Discípulos de Mestre Pedro, o Reisado dos Irmãos, que recebeu os estudantes em casa para ensinar as peças e o jeito de brincar.</p>
+<p>No ciclo natalino, o Cordão sai em cortejo pelas ruas do Benfica e celebra o Dia de Reis nos jardins da Reitoria.</p><p><a href="/historia/">Ler a história do grupo</a></p></div>
+</div></section>
+<section class="faixa anil"><div class="miolo dupla">
+<div><h2>Do blog</h2>{% for p in collections.posts %}{% if loop.index <= 2 %}<h3 style="margin-top:24px"><a href="{{ p.url }}">{{ p.data.title }}</a></h3><p>{{ p.data.resumo }}</p>{% endif %}{% endfor %}</div>
+<div><h2>Ouça o disco</h2><p style="margin-top:24px">Lançado em 2013, reúne {{ acervo.disco.faixas | length }} faixas entre peças do grupo, peças pesquisadas no Cariri e canções de outros autores.</p><a class="botao" href="{{ acervo.disco.link }}">Ouvir as faixas</a></div>
+</div></section>
+<script src="/assets/agenda.js"></script>

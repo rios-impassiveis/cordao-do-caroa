@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Acervo
+permalink: /acervo/
+resumo: O disco e registros em vídeo de cortejos, apresentações e visitas aos mestres.
+---
+<section class="faixa"><div class="miolo"><h2>Disco: {{ acervo.disco.titulo }}, {{ acervo.disco.ano }}</h2>
+<ol class="faixas">{% for f in acervo.disco.faixas %}<li>{{ f }}</li>{% endfor %}</ol>
+<a class="botao" href="{{ acervo.disco.link }}">Ouvir na Digital da Música Cearense</a></div></section>
+<section class="faixa" style="padding-top:0"><div class="miolo"><h2>Vídeos</h2>
+<ul class="videos">{% for v in acervo.videos %}<li><a href="{{ v.link }}">{{ v.titulo }}</a></li>{% endfor %}</ul>
+<p class="fonte" style="margin-top:20px">Seleção a partir do <a href="{{ site.mapa_cultural }}">perfil do grupo no Mapa Cultural do Ceará</a>.</p></div></section>

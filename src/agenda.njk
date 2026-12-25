@@ -1,0 +1,12 @@
+---
+layout: base.njk
+title: Agenda
+permalink: /agenda/
+resumo: Cortejos, apresentações e formações abertas ao público.
+---
+{% from "evento.njk" import item %}
+<section class="faixa sol"><div class="miolo"><h2>Próximas datas</h2>
+<ul class="eventos" id="futuros">{% for e in collections.eventos %}{{ item(e) }}{% endfor %}</ul>
+<p id="sem-eventos" hidden>Nenhuma data marcada agora. Acompanhe o grupo no <a href="{{ site.instagram }}">Instagram</a>.</p></div></section>
+<section class="faixa" id="bloco-passados" hidden><div class="miolo"><h2>Já aconteceu</h2><ul class="eventos passados" id="passados"></ul></div></section>
+<script src="/assets/agenda.js"></script>

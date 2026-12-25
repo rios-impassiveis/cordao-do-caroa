@@ -1,0 +1,8 @@
+---
+layout: base.njk
+---
+<article class="faixa"><div class="miolo texto prosa">
+<p class="fonte"><time datetime="{{ page.date | iso }}">{{ page.date | dataLonga }}</time></p>
+{{ content | safe }}
+<p><a href="/blog/">Todos os textos</a></p>
+</div></article>

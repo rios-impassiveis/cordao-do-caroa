@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{% set t = (title + " | " + site.nome) if title else site.nome %}
+<title>{{ t }}</title>
+<meta name="description" content="{{ resumo or site.descricao }}">
+<meta property="og:title" content="{{ t }}">
+<meta property="og:description" content="{{ resumo or site.descricao }}">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo"><div class="miolo">
+<a class="marca" href="/">Cordão do Caroá</a>
+<nav aria-label="Principal">
+{%- for i in [["/historia/","História"],["/agenda/","Agenda"],["/blog/","Blog"],["/acervo/","Acervo"],["/pesquisas/","Pesquisas"],["/contato/","Contato"]] %}
+<a href="{{ i[0] }}"{% if page.url and page.url.startsWith(i[0]) %} aria-current="page"{% endif %}>{{ i[1] }}</a>
+{%- endfor %}
+</nav></div></header>
+<main id="conteudo">
+{% if title and not semCabecalho %}<header class="faixa cab"><div class="miolo"><h1>{{ title }}</h1>{% if resumo %}<p>{{ resumo }}</p>{% endif %}</div></header>{% endif %}
+{{ content | safe }}
+</main>
+<footer class="faixa pe"><div class="miolo">
+<p>{{ site.nome }}<br>Benfica, Fortaleza, Ceará</p>
+<nav aria-label="Redes e contato"><a href="mailto:{{ site.email }}">E-mail</a><a href="{{ site.instagram }}">Instagram</a><a href="{{ site.facebook }}">Facebook</a><a href="{{ site.mapa_cultural }}">Mapa Cultural do Ceará</a></nav>
+</div></footer>
+</body>
+</html>

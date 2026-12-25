@@ -1,0 +1,12 @@
+{
+  "name": "cordao-do-caroa",
+  "version": "1.0.0",
+  "description": "Site do Reisado Brincantes Cordão do Caroá",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.2.0"
+  }
+}

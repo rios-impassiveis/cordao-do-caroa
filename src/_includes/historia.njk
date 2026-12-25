@@ -1,0 +1,6 @@
+---
+layout: base.njk
+---
+<section class="faixa"><div class="miolo texto prosa">{{ content | safe }}</div></section>
+<section class="faixa" style="padding-top:0"><div class="miolo"><h2>Linha do tempo</h2>
+<ol class="linha">{% for i in linha.itens %}<li><b>{{ i.ano }}</b><div><p>{{ i.texto }}</p><span class="fonte">Fonte: {% if i.link %}<a href="{{ i.link }}">{{ i.fonte }}</a>{% else %}{{ i.fonte }}{% endif %}</span></div></li>{% endfor %}</ol></div></section>

@@ -1,0 +1,9 @@
+{% macro item(e) %}
+<li data-dia="{{ e.data.data | iso }}">
+<div class="quando"><b>{{ e.data.data | dia }}</b>{{ e.data.data | mesAno }}</div>
+<div><h3>{{ e.data.titulo }}</h3>
+<p>{{ e.data.data | semana | capitalize }}{% if e.data.hora %}, {{ e.data.hora }}{% endif %}. {{ e.data.local }}</p>
+{{ e.content | safe }}
+{% if e.data.link %}<p><a href="{{ e.data.link }}">Mais informações<span class="pular"> sobre {{ e.data.titulo }}</span></a></p>{% endif %}
+</div></li>
+{% endmacro %}

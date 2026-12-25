@@ -1,0 +1,28 @@
+{
+  "disco": {
+    "titulo": "Cordão do Caroá",
+    "ano": "2013",
+    "link": "https://www.digitaldamusicacearense.com.br/album/cordao-do-caroa/",
+    "faixas": [
+      "Três Marias do Céu", "Boa Noite Minha Gente", "Joana D’arc", "Maria Madalena", "Noite Serenou",
+      "Sonhei com um Juazeiro", "Homenagem aos Alagoanos / O Arco-Íris / A Terra é Quem Faz o Movimento",
+      "Cortaram Cabeças do Rei da França", "Juazeiro e a Guerra", "Caminho Seco", "Rei dos Peixes", "Gabriela",
+      "Eu Vou pro Sertão Dançar Forró", "Pernambuco é Pernambucano / Beato José", "No Monte das Oliveiras",
+      "Não é José Mané", "Senhor Dono da Casa", "Hino dos Romeiros", "Alagoana"
+    ]
+  },
+  "videos": [
+    { "titulo": "Cordão do Caroá encerra ciclo natalino na Reitoria", "link": "https://www.youtube.com/watch?v=FyOlGQF6Bf4" },
+    { "titulo": "Jogo de espadas", "link": "https://www.youtube.com/watch?v=1phhnt_6AYA" },
+    { "titulo": "Abertura de portas, 2016", "link": "https://www.youtube.com/watch?v=uz35x7b2wAo" },
+    { "titulo": "Cortejo de anunciação do nascimento do Menino Jesus", "link": "https://www.youtube.com/watch?v=BPl6jN6XD_8" },
+    { "titulo": "Cortejo de celebração do nascimento de Jesus", "link": "https://www.youtube.com/watch?v=98KjrlBpLX0" },
+    { "titulo": "Visita aos mestres do Juazeiro", "link": "https://www.youtube.com/watch?v=rQyZGg7dNfA" },
+    { "titulo": "Visitando a Vila Rosinha, no Benfica", "link": "https://www.youtube.com/watch?v=uOOL1YQwS8I" },
+    { "titulo": "Meu Senhor Dono da Casa", "link": "https://www.youtube.com/watch?v=9Px3QKCb-QU" },
+    { "titulo": "Joana D’arc", "link": "https://www.youtube.com/watch?v=r82dUJQbCHk" },
+    { "titulo": "Barbalha, 2013", "link": "https://www.youtube.com/watch?v=aCYa9JfTlMs" },
+    { "titulo": "Maranguape Natal Luz", "link": "https://www.youtube.com/watch?v=Wh6hL6UbgDM" },
+    { "titulo": "TV Janela: Cordão do Caroá, 2005", "link": "https://www.youtube.com/watch?v=a07r4rNtXfk" }
+  ]
+}
