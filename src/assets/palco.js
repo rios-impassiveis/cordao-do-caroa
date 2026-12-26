@@ -19,8 +19,8 @@
       p("Tamborzeiro", 380, 600, "voz perc"), p("Tamborzeiro", 520, 600, "voz perc"), p("Tamborzeiro", 660, 600, "voz perc"),
     ],
     cabacal: () => [
-      p("Pífano 1", 280, 200, "voz"), p("Pífano 2", 480, 200, "voz"),
-      p("Zabumba", 180, 430, "voz perc"), p("Caixa", 380, 430, "voz perc"), p("Prato", 580, 430, "voz perc"),
+      p("Pífano 1", 100, 300, "voz"), p("Pífano 2", 240, 300, "voz"),
+      p("Zabumba", 380, 300, "voz perc"), p("Caixa", 520, 300, "voz perc"), p("Prato", 660, 300, "voz perc"),
     ],
   };
   const PAPEIS = {
@@ -44,7 +44,16 @@
       })),
     };
   };
-  const guardado = (modelo) => { try { return limpar(JSON.parse(localStorage.getItem("palco-" + modelo))); } catch { return null; } };
+  // Primeira formação da banda, em duas filas: quem a guardou sem mexer passa para a fila única.
+  const ANTIGA = "280,200 480,200 180,430 380,430 580,430";
+  const guardado = (modelo) => {
+    try {
+      const s = limpar(JSON.parse(localStorage.getItem("palco-" + modelo)));
+      if (s && modelo === "cabacal" && s.gente.map((g) => g.x + "," + g.y).join(" ") === ANTIGA)
+        MODELOS.cabacal().forEach((g, i) => { s.gente[i].x = g.x; s.gente[i].y = g.y; });
+      return s;
+    } catch { return null; }
+  };
   const guardar = () => { try { localStorage.setItem("palco-" + e.modelo, JSON.stringify(e)); localStorage.setItem("palco-ultimo", e.modelo); } catch {} };
   const doLink = () => {
     try {
