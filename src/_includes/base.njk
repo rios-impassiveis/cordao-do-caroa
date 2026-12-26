@@ -23,7 +23,7 @@
 <header class="topo azul"><div class="miolo">
 <a href="/"><img src="/assets/identidade/letreiro.svg" width="126" height="72" alt="Cordão do Caroá, página inicial"></a>
 <nav aria-label="Principal">
-{%- for i in [["/historia/","História"],["/agenda/","Agenda"],["/blog/","Blog"],["/acervo/","Acervo"],["/pesquisas/","Pesquisas"],["/contato/","Contato"]] %}
+{%- for i in [["/historia/","História"],["/agenda/","Agenda"],["/iniciativas/","Iniciativas"],["/blog/","Blog"],["/acervo/","Acervo"],["/pesquisas/","Pesquisas"],["/contato/","Contato"]] %}
 <a href="{{ i[0] }}"{% if page.url and page.url.startsWith(i[0]) %} aria-current="page"{% endif %}>{{ i[1] }}</a>
 {%- endfor %}
 </nav></div></header>

@@ -87,6 +87,20 @@ collections:
               - { name: resumo, label: Resumo, widget: text }
               - { name: link, label: Link, widget: string }
               - { name: sobre_o_grupo, label: É sobre o Cordão do Caroá, widget: boolean, default: true, required: false }
+      - name: iniciativas
+        label: Iniciativas vinculadas
+        file: src/_data/iniciativas.json
+        fields:
+          - name: itens
+            label: Iniciativas
+            widget: list
+            summary: "{{fields.nome}}"
+            fields:
+              - { name: nome, label: Nome, widget: string }
+              - { name: texto, label: Apresentação, widget: text, hint: "Um parágrafo curto." }
+              - { name: foto, label: Foto, widget: image, required: false }
+              - { name: credito, label: Crédito da foto, widget: string, required: false }
+              - { name: link, label: Link, widget: string, required: false, hint: "Instagram ou site da iniciativa." }
       - name: acervo
         label: Acervo
         file: src/_data/acervo.json

@@ -1,0 +1,14 @@
+---
+layout: base.njk
+title: Iniciativas vinculadas
+elemento: estrela-vermelha
+permalink: /iniciativas/
+resumo: Grupos e projetos que caminham junto com o Cordão.
+---
+<section class="faixa"><div class="miolo"><div class="cc-cartoes iniciativas">
+{% for i in iniciativas.itens %}<article class="cc-cartao">
+{% if i.foto %}<figure><img src="{{ i.foto }}" alt="{{ i.nome }}" loading="lazy">{% if i.credito %}<figcaption class="fonte">Foto: {{ i.credito }}</figcaption>{% endif %}</figure>{% endif %}
+<h2>{{ i.nome }}</h2><p>{{ i.texto }}</p>
+{% if i.link %}<p><a href="{{ i.link }}">Conhecer<span class="pular"> {{ i.nome }}</span></a></p>{% endif %}
+</article>{% endfor %}
+</div></div></section>
