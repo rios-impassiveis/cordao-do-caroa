@@ -33,7 +33,7 @@
 </main>
 <footer class="faixa pe"><div class="miolo">
 <div><img class="so-dia" src="/assets/identidade/assinatura.webp" width="800" height="500" loading="lazy" alt="{{ site.nome }}"><img class="so-noite" src="/assets/identidade/assinatura-escuro.webp" width="800" height="500" loading="lazy" alt="{{ site.nome }}"><p class="fonte" style="margin:12px 0 0">Arte do boi: Audifax Rios</p></div>
-<nav aria-label="Redes e contato"><a href="mailto:{{ site.email }}">E-mail</a><a href="{{ site.instagram }}">Instagram</a><a href="{{ site.facebook }}">Facebook</a><a href="{{ site.mapa_cultural }}">Mapa Cultural do Ceará</a></nav>
+<nav aria-label="Redes e contato"><a href="mailto:{{ site.email }}">E-mail</a>{% if site.whatsapp %}<a href="{{ site.whatsapp | zap }}">WhatsApp</a>{% endif %}<a href="{{ site.instagram }}">Instagram</a><a href="{{ site.facebook }}">Facebook</a><a href="{{ site.mapa_cultural }}">Mapa Cultural do Ceará</a><a href="/mapa-de-palco/">Mapa de palco</a></nav>
 </div></footer>
 {% if title %}<div class="cc-barrado"></div>{% endif %}
 </body>

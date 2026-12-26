@@ -6,6 +6,7 @@ permalink: /contato/
 resumo: Para convites, formações, pesquisas e imprensa.
 ---
 <section class="faixa"><div class="miolo dupla">
-<div><h2>Fale com o grupo</h2><p style="margin-top:16px"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p><p><a href="{{ site.instagram }}">Instagram</a><br><a href="{{ site.facebook }}">Facebook</a></p></div>
+<div><h2>Fale com o grupo</h2><p style="margin-top:16px"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>{% if site.whatsapp %}<p><a href="{{ site.whatsapp | zap }}">WhatsApp: {{ site.whatsapp }}</a></p>{% endif %}<p><a href="{{ site.instagram }}">Instagram</a><br><a href="{{ site.facebook }}">Facebook</a></p></div>
 <div><h2>Quer brincar?</h2><p style="margin-top:16px">O grupo costuma abrir ciclos de formação gratuitos no segundo semestre, antes das festas de Natal. As inscrições são anunciadas nas redes e no site da UFC.</p></div>
 </div></section>
+<section class="faixa"><div class="miolo dupla"><div><h2>Vai receber o Cordão?</h2><p style="margin-top:16px">Veja quantas pessoas sobem ao palco e quais microfones a equipe de som precisa preparar.</p><p><a href="/mapa-de-palco/">Abrir o mapa de palco</a></p></div></div></section>

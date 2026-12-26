@@ -1,0 +1,38 @@
+---
+layout: base.njk
+title: Mapa de palco
+permalink: /mapa-de-palco/
+resumo: Monte o palco da apresentação e envie para a equipe de som.
+---
+<section class="faixa"><div class="miolo palco" id="palco" data-contato="{{ [site.email, site.whatsapp] | juntar }}" data-nome="{{ site.nome }}">
+<form class="ajustes" id="ajustes" autocomplete="off">
+<fieldset><legend>Modelo</legend><div class="opcoes" id="modelos">
+<label><input type="radio" name="modelo" value="reisado" checked> Reisado</label>
+<label><input type="radio" name="modelo" value="cabacal"> Banda cabaçal</label></div></fieldset>
+<label for="evento">Apresentação<input id="evento" maxlength="60"></label>
+<label for="quando">Data e horário<input id="quando" maxlength="50"></label>
+<label for="onde">Local<input id="onde" maxlength="70"></label>
+<label for="obs">Observações para o som<textarea id="obs" rows="3" maxlength="260"></textarea></label>
+<fieldset><legend>Quem está no palco</legend>
+<p class="fonte">Marque os microfones de cada pessoa. Para mudar de lugar, arraste no mapa ou use as setas do teclado.</p>
+<ul class="gente" id="gente"></ul>
+<div class="somar"><label for="papel">Incluir<input id="papel" list="papeis" maxlength="22"></label><datalist id="papeis"></datalist><button type="button" class="cc-botao cc-botao--vazado" id="incluir">Incluir</button></div>
+</fieldset>
+</form>
+<div class="folha-lado">
+<div class="botoes acoes">
+<button type="button" class="cc-botao" id="baixar">Baixar imagem</button>
+<button type="button" class="cc-botao cc-botao--vazado" id="enviar" hidden>Enviar imagem</button>
+<button type="button" class="cc-botao cc-botao--vazado" id="imprimir">Imprimir ou PDF</button>
+<button type="button" class="cc-botao cc-botao--vazado" id="link">Copiar link</button>
+</div>
+<svg id="folha" viewBox="0 0 800 1131" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Mapa de palco"></svg>
+<div class="botoes acoes">
+<button type="button" class="cc-botao cc-botao--vazado" id="desfazer" disabled>Desfazer</button>
+<button type="button" class="cc-botao cc-botao--vazado" id="virar">Virar o palco</button>
+<button type="button" class="cc-botao cc-botao--vazado" id="zerar">Voltar ao modelo</button>
+</div>
+<p class="fonte" id="aviso" role="status">As mudanças ficam guardadas neste aparelho.</p>
+</div>
+</div></section>
+<script src="/assets/palco.js"></script>

@@ -10,6 +10,12 @@ module.exports = function (cfg) {
   cfg.addPassthroughCopy("src/assets");
 
   cfg.addFilter("iso", iso);
+  // Aceita o número escrito de qualquer jeito: "(85) 90000-0000" ou "+55 85 ...".
+  cfg.addFilter("zap", (n) => {
+    const d = String(n || "").replace(/\D/g, "").replace(/^0+/, "");
+    return d ? "https://wa.me/" + (d.length <= 11 ? "55" + d : d) : "";
+  });
+  cfg.addFilter("juntar", (l) => l.filter(Boolean).join(" · "));
   // ["Ana", "Bia", "Caio"] vira "Ana, Bia e Caio".
   cfg.addFilter("nomes", (n) => new Intl.ListFormat("pt-BR").format([].concat(n || []).filter(Boolean)));
   cfg.addFilter("dataLonga", fmt({ day: "numeric", month: "long", year: "numeric" }));
