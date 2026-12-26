@@ -15,6 +15,11 @@ module.exports = function (cfg) {
     const d = String(n || "").replace(/\D/g, "").replace(/^0+/, "");
     return d ? "https://wa.me/" + (d.length <= 11 ? "55" + d : d) : "";
   });
+  // Fotos dentro dos textos só carregam quando a pessoa rola até elas.
+  cfg.amendLibrary("md", (md) => {
+    const img = md.renderer.rules.image;
+    md.renderer.rules.image = (t, i, ...r) => { t[i].attrSet("loading", "lazy"); t[i].attrSet("decoding", "async"); return img(t, i, ...r); };
+  });
   cfg.addFilter("juntar", (l) => l.filter(Boolean).join(" · "));
   // ["Ana", "Bia", "Caio"] vira "Ana, Bia e Caio".
   cfg.addFilter("nomes", (n) => new Intl.ListFormat("pt-BR").format([].concat(n || []).filter(Boolean)));

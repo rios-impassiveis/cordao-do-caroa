@@ -49,3 +49,7 @@ Entre em `/admin/`.
 npm install
 npm start
 ```
+
+## Fotos
+
+O painel reduz cada foto antes de enviar: WebP, até 1600 px no lado maior, sem dados de localização. Arquivos que continuem acima de 3 MB são recusados. Guarde os originais fora do site (Google Drive e um HD) e os vídeos no YouTube. Foto enviada direto pelo GitHub, sem passar pelo painel, não é reduzida.
