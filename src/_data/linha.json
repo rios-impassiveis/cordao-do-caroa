@@ -1,13 +1,58 @@
 {
   "itens": [
-    { "ano": "2000", "texto": "Estudantes de Pedagogia da UFC, moradores do Benfica e artistas da cidade começam a organizar atividades artísticas e vivências em torno do Centro Acadêmico Paulo Freire. O antigo blog do grupo situa o nascimento em 2001, num sarau durante a greve das universidades.", "fonte": "PREX/UFC, 2016; blog do grupo", "link": "https://prex.ufc.br/pt/reisado-brincantes-cordao-do-caroa-e-aprovado-em-edital-da-secretaria-de-cultura-do-ce/" },
-    { "ano": "2003", "texto": "O Cordão é reconhecido como Programa de Extensão da UFC. No mesmo ano se aproxima do Reisado Discípulos de Mestre Pedro, o Reisado dos Irmãos, de Juazeiro do Norte.", "fonte": "PREX/UFC, 2016; Schrader, 2011", "link": "https://repositorio.ufc.br/handle/riufc/3117" },
-    { "ano": "2004", "texto": "Depois de visitas constantes aos mestres de Juazeiro do Norte, o grupo adota de vez a brincadeira do reisado.", "fonte": "Schrader, 2011", "link": "https://repositorio.ufc.br/handle/riufc/3117" },
-    { "ano": "2008", "texto": "O grupo realiza, com a Faculdade de Educação, o IV Seminário de Arte e Educação: Círculos de Cultura de Paulo Freire.", "fonte": "Blog do grupo, 2008", "link": "https://brincantes.blogspot.com/2008/08/iv-seminrio-de-arte-e-educao-crculos-de.html" },
-    { "ano": "2013", "texto": "Sai o disco Cordão do Caroá, com 19 faixas entre peças do grupo, peças pesquisadas no Cariri e canções de outros autores.", "fonte": "Digital da Música Cearense", "link": "https://www.digitaldamusicacearense.com.br/album/cordao-do-caroa/" },
-    { "ano": "2016", "texto": "O projeto “Ciclo Natalino no Benfica – Dia de Reis na Reitoria da UFC” é classificado no XIII Edital Ceará Natal de Luz, na categoria Grupos de Tradição Natalina.", "fonte": "PREX/UFC, 2016", "link": "https://prex.ufc.br/pt/reisado-brincantes-cordao-do-caroa-e-aprovado-em-edital-da-secretaria-de-cultura-do-ce/" },
-    { "ano": "2017", "texto": "Rafael de Paulo, brincante desde 2013, assume como mestre.", "fonte": "O Povo, 2019", "link": "https://mais.opovo.com.br/jornal/cidades/2019/01/04/reisado-atravessa-geracoes-ganhando-as-ruas-no-ceara.html" },
-    { "ano": "2024", "texto": "Começa a transição da Pró-Reitoria de Extensão para a Pró-Reitoria de Cultura da UFC, como ação cultural permanente.", "fonte": "Procult/UFC", "link": "https://procult.ufc.br/pt/brincantes-cordao-do-caroa/" },
-    { "ano": "2026", "texto": "Em outubro e novembro, o grupo oferece um ciclo de formação gratuito em Reisado de Congo Cearense: 12 encontros e 40 vagas na Faculdade de Educação.", "fonte": "UFC Informa, 2026", "link": "https://ufcinforma.ufc.br/pt/noticias/abertas-as-inscricoes-para-ciclo-de-formacao-sobre-reisado-de-congo-cearense" }
+    {
+      "ano": "2001",
+      "texto": "Estudantes de Pedagogia da UFC, moradores do Benfica e artistas da cidade começam a organizar atividades artísticas e vivências em torno do Centro Acadêmico Paulo Freire. Tudo isso durante uma grande greve das universidades.",
+      "fonte": "PREX/UFC, 2016; blog do grupo",
+      "link": "https://prex.ufc.br/pt/reisado-brincantes-cordao-do-caroa-e-aprovado-em-edital-da-secretaria-de-cultura-do-ce/"
+    },
+    {
+      "ano": "2003",
+      "texto": "O Cordão é reconhecido como Programa de Extensão da UFC. No mesmo ano se aproxima do Reisado Discípulos de Mestre Pedro, o Reisado dos Irmãos, de Juazeiro do Norte.",
+      "fonte": "PREX/UFC, 2016; Schrader, 2011",
+      "link": "https://repositorio.ufc.br/handle/riufc/3117"
+    },
+    {
+      "ano": "2004",
+      "texto": "Depois de visitas constantes aos mestres de Juazeiro do Norte, o grupo adota de vez a brincadeira do reisado.",
+      "fonte": "Schrader, 2011",
+      "link": "https://repositorio.ufc.br/handle/riufc/3117"
+    },
+    {
+      "ano": "2008",
+      "texto": "O grupo realiza, com a Faculdade de Educação, o IV Seminário de Arte e Educação: Círculos de Cultura de Paulo Freire.",
+      "fonte": "Blog do grupo, 2008",
+      "link": "https://brincantes.blogspot.com/2008/08/iv-seminrio-de-arte-e-educao-crculos-de.html"
+    },
+    {
+      "ano": "2013",
+      "texto": "Sai o disco Cordão do Caroá, com 19 faixas entre peças do grupo, peças pesquisadas no Cariri e canções de outros autores.",
+      "fonte": "Digital da Música Cearense",
+      "link": "https://www.digitaldamusicacearense.com.br/album/cordao-do-caroa/"
+    },
+    {
+      "ano": "2016",
+      "texto": "O projeto “Ciclo Natalino no Benfica – Dia de Reis na Reitoria da UFC” é classificado no XIII Edital Ceará Natal de Luz, na categoria Grupos de Tradição Natalina.",
+      "fonte": "PREX/UFC, 2016",
+      "link": "https://prex.ufc.br/pt/reisado-brincantes-cordao-do-caroa-e-aprovado-em-edital-da-secretaria-de-cultura-do-ce/"
+    },
+    {
+      "ano": "2017",
+      "texto": "Rafael de Paulo, brincante desde 2013, assume como mestre.",
+      "fonte": "O Povo, 2019",
+      "link": "https://mais.opovo.com.br/jornal/cidades/2019/01/04/reisado-atravessa-geracoes-ganhando-as-ruas-no-ceara.html"
+    },
+    {
+      "ano": "2024",
+      "texto": "Começa a transição da Pró-Reitoria de Extensão para a Pró-Reitoria de Cultura da UFC, como ação cultural permanente.",
+      "fonte": "Procult/UFC",
+      "link": "https://procult.ufc.br/pt/brincantes-cordao-do-caroa/"
+    },
+    {
+      "ano": "2026",
+      "texto": "Em outubro e novembro, o grupo oferece um ciclo de formação gratuito em Reisado de Congo Cearense: 12 encontros e 40 vagas na Faculdade de Educação.",
+      "fonte": "UFC Informa, 2026",
+      "link": "https://ufcinforma.ufc.br/pt/noticias/abertas-as-inscricoes-para-ciclo-de-formacao-sobre-reisado-de-congo-cearense"
+    }
   ]
 }
